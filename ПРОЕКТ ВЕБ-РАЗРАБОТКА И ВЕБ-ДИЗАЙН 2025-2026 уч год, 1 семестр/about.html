@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Об авторе</title>
+  <link rel="stylesheet" href="./css/about.css">
+</head>
+<body>
+  <nav class="nav">
+    <div class="container nav-row">
+      <a href="index.html" class="logo"><h1>Dev|Admin</h1></a>
+      <ul class="nav-list">
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="about.html" class="nav-list__link--active">Об авторе</a></li>
+        <li><a href="services.html">Услуги</a></li>
+        <li><a href="contacts.html">Контакты</a></li>
+      </ul>
+    </div>
+  </nav>
+<section class="about-section">
+  <div class="container about-container">
+    <div class="about-text">
+      <h1 class="h32">Об авторе</h1>
+      <p>
+        Привет! Меня зовут <b>Ростислав</b>. Я увлекаюсь технологиями, автоматикой,
+        компьютерами и всем, что связано с IT. Люблю создавать современные и удобные сайты,
+        а также разбираться в том, как устроены цифровые системы.
+      </p>
+      <p>
+        Я закончил <b>Павлодарский колледж ВКИНЕУ</b>, где получил крепкую техническую базу
+        и интерес к автоматизации. Сейчас обучаюсь на <b>3 курсе ПГУ</b> с майнером
+        “Предпринимательские дела” и уклоном в <b>веб-дизайн</b>.
+      </p>
+      <p>
+        Сегодня я развиваюсь как <b>системный администратор</b> и <b>веб-дизайнер</b>.
+        Мне нравится настраивать серверы, разбираться в сетях и автоматизировать процессы.
+      </p>
+      <p>
+        Помимо IT, мне близка тема <b>техники и электроники</b> — люблю собирать устройства,
+        работать с автоматикой и узнавать новое о цифровом мире.
+      </p>
+    </div>
+
+    <div class="slider">
+      <div class="slides">
+        <div class="slide"><img src="img/9af7f7e1-9512-44b5-a96c-c6997f5a62d2.png" alt="Фото 1"></div>
+        <div class="slide"><img src="img/0qmm-dYUnrhKWsgmClbLEvBSfpfJUngkZtPxgiqMiNw.jpg" alt="Фото 2"></div>
+        <div class="slide"><img src="img/2024-06-13_120456.jpg" alt="Фото 3"></div>
+      </div>
+      <div class="dots">
+        <span class="dot active"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+      </div>
+    </div>
+  </div>
+</section>
+<footer class="footer">
+  <div class="container">
+    <div class="footer-content">
+      <div class="footer-left">
+        <h2>Каерденов Р.А. CS-306(c)</h2>
+        <p>© 2025. Все права защищены.</p>
+      </div>
+      <div class="footer-nav">
+        <ul>
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="about.html">Об авторе</a></li>
+          <li><a href="services.html">Услуги</a></li>
+          <li><a href="contacts.html">Контакты</a></li>
+        </ul>
+      </div>
+      <div class="footer-center">
+        <p>Разработка и поддержка веб-проектов: дизайн, код, инфраструктура.</p>
+      </div>
+    </div>
+  </div>
+</footer>
+<script>
+let slideIndex = 0;
+const slides = document.querySelector('.slides');
+const images = document.querySelectorAll('.slides img');
+const dots = document.querySelectorAll('.dot');
+const total = images.length;
+function showSlide(index) {
+  slideIndex = (index + total) % total;
+  slides.style.transform = `translateX(-${slideIndex * 100}%)`;
+  dots.forEach(dot => dot.classList.remove('active'));
+  dots[slideIndex].classList.add('active');
+}
+dots.forEach((dot, i) => {
+  dot.addEventListener('click', () => showSlide(i));
+});
+</script>
+<button class="scroll-top" id="scrollTopBtn" title="Наверх">↑</button>
+<script>
+  const scrollBtn = document.getElementById("scrollTopBtn");
+  window.addEventListener("scroll", () => {
+    if (window.scrollY > 400) {
+      scrollBtn.classList.add("show");
+    } else {
+      scrollBtn.classList.remove("show");
+    }
+  });
+  scrollBtn.addEventListener("click", () => {
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth"
+    });
+  });
+</script>
+</body>
+</html>

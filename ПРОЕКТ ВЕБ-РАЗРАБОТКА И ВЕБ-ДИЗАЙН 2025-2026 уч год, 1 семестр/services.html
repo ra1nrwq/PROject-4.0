@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Услуги</title>
+  <link rel="stylesheet" href="./css/services.css">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <nav class="nav">
+      <div class="container nav-row">
+        <a href="index.html" class="logo">Dev|Admin</a>
+        <ul class="nav-list">
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="about.html">Об авторе</a></li>
+          <li><a href="services.html" class="nav-list__link--active">Услуги</a></li>
+          <li><a href="contacts.html">Контакты</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+  <main class="container">
+    <h1 class="section-title">Услуги</h1>
+    <section>
+      <h2 class="subtitle">Веб-дизайн и разработка</h2>
+      <div class="cards-grid">
+        <div class="card">
+          <div class="icon">🎨</div>
+          <h3>Макет Figma</h3>
+          <p>Создание прототипа и макета интерфейса, удобного для пользователей и бизнеса.</p>
+        </div>
+        <div class="card">
+          <div class="icon">🖌️</div>
+          <h3>Веб-дизайн</h3>
+          <p>Разработка современного дизайна, цветовых схем и адаптивного интерфейса.</p>
+        </div>
+        <div class="card">
+          <div class="icon">💻</div>
+          <h3>HTML/CSS/JS</h3>
+          <p>Верстка по макету с адаптивностью и динамическими эффектами на JavaScript.</p>
+        </div>
+        <div class="card">
+          <div class="icon">⚙️</div>
+          <h3>Бэкенд</h3>
+          <p>Серверная логика, базы данных, обработка форм и интеграция с API на PHP.</p>
+        </div>
+        <div class="card">
+          <div class="icon">🏆</div>
+          <h3>Под ключ</h3>
+          <p>Полный пакет: макет, дизайн, верстка, JS и серверная часть — готовый проект.</p>
+        </div>
+      </div>
+    </section>
+    <section>
+      <h2 class="subtitle">Системное администрирование и электротехника</h2>
+      <div class="cards-grid admin-grid">
+        <div class="card">
+          <div class="icon">🖥️</div>
+          <h3>Системное администрирование</h3>
+          <p>Настройка серверов, поддержка рабочих станций, управление сетью и безопасностью.</p>
+        </div>
+        <div class="card">
+          <div class="icon">🔌</div>
+          <h3>Электротехника</h3>
+          <p>Монтаж, ремонт оборудования, прокладка кабелей и установка электрических устройств.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+<footer class="footer">
+  <div class="container">
+    <div class="footer-content">
+      <div class="footer-left">
+        <h2>Каерденов Р.А. CS-306(c)</h2>
+        <p>© 2025. Все права защищены.</p>
+      </div>
+      <div class="footer-nav">
+        <ul>
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="about.html">Об авторе</a></li>
+          <li><a href="services.html">Услуги</a></li>
+          <li><a href="contacts.html">Контакты</a></li>
+        </ul>
+      </div>
+      <div class="footer-center">
+        <p>Разработка и поддержка веб-проектов: дизайн, код, инфраструктура.</p>
+      </div>
+    </div>
+  </div>
+</footer>
+<button class="scroll-top" id="scrollTopBtn" title="Наверх">↑</button>
+<script>
+  const scrollBtn = document.getElementById("scrollTopBtn");
+  window.addEventListener("scroll", () => {
+    if (window.scrollY > 400) {
+      scrollBtn.classList.add("show");
+    } else {
+      scrollBtn.classList.remove("show");
+    }
+  });
+  scrollBtn.addEventListener("click", () => {
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth"
+    });
+  });
+</script>
+</body>
+</html>
